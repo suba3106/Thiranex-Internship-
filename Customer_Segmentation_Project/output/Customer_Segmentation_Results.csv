@@ -1,0 +1,61 @@
+Customer_ID,Gender,Age,City,Annual_Income_INR,Purchases_12M,Avg_Order_INR,Total_Spend_INR,Days_Since_Last_Purchase,Cluster,Customer_Segment,Age_Group
+C001,Female,58,Coimbatore,47184,1,6374,6374,71,0,Regular Customers,55+
+C002,Female,26,Mumbai,44868,22,6367,140074,140,1,At-Risk High-Spending Customers,26-35
+C003,Female,45,Mumbai,26331,1,1067,1067,56,0,Regular Customers,36-45
+C004,Male,56,Coimbatore,24956,18,1928,34704,167,0,Regular Customers,55+
+C005,Male,46,Bengaluru,90926,26,353,9178,41,2,High-Value Active Customers,46-55
+C006,Female,35,Hyderabad,58758,7,3057,21399,27,0,Regular Customers,26-35
+C007,Male,24,Chennai,112104,28,3117,87276,155,1,At-Risk High-Spending Customers,18-25
+C008,Female,64,Mumbai,138435,18,1322,23796,97,3,Potential Customers,55+
+C009,Female,36,Pune,112800,19,1875,35625,18,2,High-Value Active Customers,36-45
+C010,Male,32,Bengaluru,93861,3,2207,6621,26,0,Regular Customers,26-35
+C011,Female,47,Pune,113638,6,3332,19992,91,3,Potential Customers,46-55
+C012,Female,35,Coimbatore,36717,20,5501,110020,44,2,High-Value Active Customers,26-35
+C013,Female,47,Pune,117471,9,5542,49878,177,3,Potential Customers,46-55
+C014,Male,38,Bengaluru,32663,8,562,4496,81,0,Regular Customers,36-45
+C015,Female,22,Pune,73307,30,4946,148380,81,1,At-Risk High-Spending Customers,18-25
+C016,Female,49,Bengaluru,121712,29,5566,161414,118,1,At-Risk High-Spending Customers,46-55
+C017,Male,26,Pune,82651,24,4898,117552,138,1,At-Risk High-Spending Customers,26-35
+C018,Male,55,Coimbatore,130311,29,5080,147320,103,1,At-Risk High-Spending Customers,46-55
+C019,Female,26,Coimbatore,147372,3,6491,19473,13,3,Potential Customers,26-35
+C020,Female,58,Hyderabad,59938,26,5874,152724,109,1,At-Risk High-Spending Customers,55+
+C021,Female,42,Pune,140696,17,2359,40103,142,3,Potential Customers,36-45
+C022,Male,64,Chennai,48029,22,4698,103356,69,2,High-Value Active Customers,55+
+C023,Male,36,Mumbai,131971,6,4016,24096,1,3,Potential Customers,36-45
+C024,Female,29,Coimbatore,45894,28,5422,151816,77,1,At-Risk High-Spending Customers,26-35
+C025,Male,41,Hyderabad,60349,18,4644,83592,1,2,High-Value Active Customers,36-45
+C026,Female,19,Chennai,47325,30,3273,98190,79,2,High-Value Active Customers,18-25
+C027,Female,33,Mumbai,38645,3,6295,18885,125,0,Regular Customers,26-35
+C028,Female,26,Bengaluru,51657,22,4193,92246,141,1,At-Risk High-Spending Customers,26-35
+C029,Female,51,Pune,128923,7,4717,33019,177,3,Potential Customers,46-55
+C030,Male,37,Mumbai,122593,22,5623,123706,96,1,At-Risk High-Spending Customers,36-45
+C031,Male,46,Chennai,49720,8,2140,17120,17,0,Regular Customers,46-55
+C032,Female,55,Pune,78323,19,2104,39976,2,2,High-Value Active Customers,46-55
+C033,Male,58,Chennai,33433,8,852,6816,9,0,Regular Customers,55+
+C034,Female,50,Mumbai,80391,9,5780,52020,125,3,Potential Customers,46-55
+C035,Female,26,Chennai,141907,8,4174,33392,105,3,Potential Customers,26-35
+C036,Male,24,Pune,130997,12,3769,45228,106,3,Potential Customers,18-25
+C037,Female,21,Coimbatore,43799,2,3598,7196,87,0,Regular Customers,18-25
+C038,Male,30,Coimbatore,67862,18,3975,71550,36,2,High-Value Active Customers,26-35
+C039,Female,35,Chennai,139275,8,917,7336,114,3,Potential Customers,26-35
+C040,Female,59,Hyderabad,21868,3,6473,19419,61,0,Regular Customers,55+
+C041,Female,49,Hyderabad,144185,7,3585,25095,16,3,Potential Customers,46-55
+C042,Male,18,Pune,120346,9,4027,36243,74,3,Potential Customers,18-25
+C043,Female,64,Chennai,145577,5,1855,9275,76,3,Potential Customers,55+
+C044,Female,55,Mumbai,33979,24,2869,68856,15,2,High-Value Active Customers,46-55
+C045,Female,48,Mumbai,149819,30,4650,139500,41,1,At-Risk High-Spending Customers,46-55
+C046,Female,23,Hyderabad,66712,3,5174,15522,18,0,Regular Customers,18-25
+C047,Female,25,Hyderabad,82543,19,5170,98230,11,2,High-Value Active Customers,18-25
+C048,Male,60,Coimbatore,100934,30,2436,73080,53,2,High-Value Active Customers,55+
+C049,Male,34,Hyderabad,121752,5,5802,29010,166,3,Potential Customers,26-35
+C050,Female,38,Chennai,37016,1,4054,4054,160,0,Regular Customers,36-45
+C051,Male,52,Chennai,73877,17,2472,42024,34,2,High-Value Active Customers,46-55
+C052,Male,33,Mumbai,114869,10,1592,15920,113,3,Potential Customers,26-35
+C053,Female,59,Coimbatore,20050,22,4843,106546,77,2,High-Value Active Customers,55+
+C054,Female,34,Bengaluru,48258,29,1176,34104,142,2,High-Value Active Customers,26-35
+C055,Male,36,Mumbai,73215,23,3108,71484,53,2,High-Value Active Customers,36-45
+C056,Male,49,Bengaluru,83829,29,716,20764,24,2,High-Value Active Customers,46-55
+C057,Male,20,Coimbatore,18929,11,1371,15081,164,0,Regular Customers,18-25
+C058,Female,65,Chennai,133824,18,6080,109440,110,1,At-Risk High-Spending Customers,55+
+C059,Female,22,Hyderabad,57073,18,595,10710,95,0,Regular Customers,18-25
+C060,Male,26,Coimbatore,28965,10,3287,32870,11,0,Regular Customers,26-35
